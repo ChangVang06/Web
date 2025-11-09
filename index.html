@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bộ Siêu Tập</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fafafa;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 30px;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+      gap: 20px;
+      justify-items: center;
+    }
+
+    .item {
+      display: flex;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      width: 90%;
+      max-width: 500px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      cursor: pointer;
+      text-decoration: none;
+      color: black;
+    }
+
+    .item:hover {
+      transform: scale(1.02);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .item img {
+      width: 40%;
+      object-fit: cover;
+    }
+
+    .info {
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .info h2 {
+      margin: 0 0 10px;
+      font-size: 1.2rem;
+      color: #222;
+    }
+
+    .info p {
+      margin: 0;
+      color: #555;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>Bộ Siêu Tập</h1>
+
+  <div class="container">
+
+    <a href="https://sites.google.com/view/phanthanhliemductri/h%E1%BB%93-s%C6%A1?authuser=0" class="item">
+      <img src="/img/liem.jpg" alt="Ảnh 1">
+      <div class="info">
+        <h2>Phan Thanh Liêm</h2>
+        <p>Teacher tại Trường THCS - THPT Đức Trí</p>
+      </div>
+    </a>
+
+    <div class="item" onclick="playOnly('audio-phuc')">
+  <img src="/img/phuc.jpg" alt="Ảnh 2">
+  <div class="info">
+    <h2>Phạm Nguyễn Gia Phúc</h2>
+    <p>2006 - 2024<br>Nữ<br>   !!!!🔊!!!!</p>
+  </div>
+  <audio id="audio-phuc" src="/mp3/Nam Mô A Di Đà Phật.mp3"></audio>
+</div>
+
+<script>
+  function playOnly(id) {
+    const audio = document.getElementById(id);
+    audio.currentTime = 0;
+    audio.play();
+  }
+</script>
+
+    <a href="https://vi.wikipedia.org/wiki/H%E1%BB%8D_Chu%E1%BB%99t" class="item">
+      <img src="/img/viet.jpg" alt="Ảnh 3">
+      <div class="info">
+        <h2>Phan Khắc Việt</h2>
+        <p>Giới Animalia <br>Ngành Chordata<br>Lớp Mammalia<br>Bộ Rodentia<br>Liên họ Muroidea<br>
+        Họ Muridae
+        </p>
+      </div>
+    </a>
+
+    <a href="https://sites.google.com/view/trncaotinpht/th%C3%B4ng-tin-b%E1%BB%87nh-nh%C3%A2n?authuser=0" class="item">
+      <img src="/img/phat.jpg" alt="Ảnh 4">
+      <div class="info">
+        <h2>Trần Cao Tiến Phát</h2>
+        <p>Đái tháo đường typ 2:<br>-Không kiểm soát tốt.<br>-ICD-10: E11.9<br>Gout (gout mãn/ tái phát):<br>-Viêm khớp gout cấp khu trú ngón cái bàn chân trái.<br>-ICD-10: M10.9
+        </p>
+      </div>
+    </a>
+
+    <a href="xxx" class="item">
+      <img src="xxx" alt="Ảnh 5">
+      <div class="info">
+        <h2>xxx</h2>
+        <p>Thông tin cơ bản: xxx</p>
+      </div>
+    </a>
+
+    <a href="xxx" class="item">
+      <img src="xxx" alt="Ảnh 6">
+      <div class="info">
+        <h2>xxx</h2>
+        <p>Thông tin cơ bản: xxx</p>
+      </div>
+    </a>
+
+    <a href="xxx" class="item">
+      <img src="xxx" alt="Ảnh 7">
+      <div class="info">
+        <h2>xxx</h2>
+        <p>Thông tin cơ bản: xxx</p>
+      </div>
+    </a>
+
+    <a href="xxx" class="item">
+      <img src="xxx" alt="Ảnh 8">
+      <div class="info">
+        <h2>xxx</h2>
+        <p>Thông tin cơ bản: xxx</p>
+      </div>
+    </a>
+
+    <a href="xxx" class="item">
+      <img src="xxx" alt="Ảnh 9">
+      <div class="info">
+        <h2>xxx</h2>
+        <p>Thông tin cơ bản: xxx</p>
+      </div>
+    </a>
+
+    <a href="xxx" class="item">
+      <img src="xxx" alt="Ảnh 10">
+      <div class="info">
+        <h2>xxx</h2>
+        <p>Thông tin cơ bản: xxx</p>
+      </div>
+    </a>
+
+  </div>
+</body>
+</html>
